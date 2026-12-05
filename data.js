@@ -61,11 +61,11 @@ window.PS = {
   ],
   awards: [
     ['Gold Award, India','Aug 2026','presented by Director Jayalatha Ramachandran, for AI PoCs, solution design and client engagements'],
-    ['Above and Beyond','May 2026','client demos alongside GenAI delivery'],
-    ['Value Creation','Mar 2026','AI-for-SDLC demo to a banking client'],
-    ['Bronze Award, India and APAC','Jan 2026','new GenAI capabilities for client projects'],
-    ['Above and Beyond','Aug 2025','Leadership Connect demo'],
-    ['Value Creation','Apr 2025','automation and AI PoCs']
+    ['Recognition: Above and Beyond','May 2026','client demos alongside GenAI delivery'],
+    ['Recognition: Value Creation','Mar 2026','AI-for-SDLC demo to a banking client'],
+    ['Bronze Awards, India and India APAC','Jan 2026','new GenAI capabilities for client projects'],
+    ['Recognition: Above and Beyond','Aug 2025','Leadership Connect demo'],
+    ['Recognition: Value Creation','Apr 2025','automation and AI PoCs']
   ],
   modules: [['Introduction to AI','-2_q49Xxyb0'],['Python for AI','SdVAD0FXuc0'],['Mathematics for AI','gZUAf8GmgVU'],['Data preprocessing','5-h73M0xLa4'],['ML fundamentals','naQZIG0OpoM'],['Supervised learning','8YGORPOnwok'],['Unsupervised learning','8O3KSImIT3I'],['Deep learning','8Kg_Vb9_B-o'],['Computer vision','Xvz0lXLAjP8'],['NLP','HyokrRFsnIA']],
   svit: [

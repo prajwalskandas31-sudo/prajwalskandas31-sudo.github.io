@@ -4,7 +4,7 @@ window.PSAgent = (function(){
     {k:['built','projects','project','work','portfolio','made','build'], q:'What has he built?',
      a:'Four highlights: <b>Astra Voice</b>, KYC confirmation calls in five Indian languages (Scaler × Wispr Flow finalist). A <b>multi-agent workflow</b> for a US bank that cut 40 hrs to 10. <b>Sahayak</b>, long-term memory for an assistant. And a <b>voice agent with a 3D avatar</b> that replies in under 2 seconds.'},
     {k:['impact','results','numbers','metrics','cgi','achieve'], q:'What impact has he had?',
-     a:'At CGI his systems cut a finance evaluation run from <b>2 hrs to 5 min</b> and ETL configuration from <b>12 hrs to 10 min</b>, and lifted QA productivity <b>30–40%</b>. That earned <b>7 CGI awards and recognitions</b>, including Gold in Aug 2026.'},
+     a:'At CGI his systems cut a finance evaluation run from <b>2 hrs to 5 min</b> and ETL configuration from <b>12 hrs to 10 min</b>, and lifted QA productivity <b>30–40%</b>. That earned him the <b>Gold Award</b> (Aug 2026) and two <b>Bronze Awards</b>, plus four recognitions.'},
     {k:['train','training','teach','course','workshop','team'], q:'Can he train my team?',
      a:'Yes. He taught a full 10-module AI engineering course, now free on YouTube with Colab labs, and runs workshops at SVIT. He shapes GenAI training around the tools your engineers already use.'},
     {k:['now','current','doing','job','role','ms clinical','where'], q:'What is he doing now?',
@@ -14,7 +14,7 @@ window.PSAgent = (function(){
     {k:['stack','tech','skills','tools','langgraph','rag','python'], q:'What is his stack?',
      a:'Python, FastAPI and Next.js; LangGraph, LangChain, RAG and MCP; GPT, Claude and Gemini on Azure AI Foundry and AWS Bedrock; Redis, PostgreSQL and Docker.'},
     {k:['award','awards','gold','recognition'], q:'What awards has he won?',
-     a:'Seven CGI awards and recognitions in under two years, including the <b>Gold Award (India)</b> in Aug 2026, two Bronze awards and two Above and Beyond awards. At college, the Best Leadership Award.'},
+     a:'At CGI, in under two years: three awards, the <b>Gold Award (India)</b> in Aug 2026 and two <b>Bronze Awards</b> (India, and India APAC), plus four recognitions: two Above and Beyond and two Value Creation. At college, the Best Leadership Award.'},
     {k:['hobby','sing','run','marathon','fun','outside'], q:'What is he like outside work?',
      a:'A singer first, training for the Times Marathon in Bengaluru this December, and starting MMA from scratch. Ex-NCC cadet.'}
   ];
