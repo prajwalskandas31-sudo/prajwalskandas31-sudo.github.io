@@ -4,7 +4,7 @@ window.PSAgent = (function(){
     {k:['built','projects','project','work','portfolio','made','build'], q:'What has he built?',
      a:'Four highlights: <b>Astra Voice</b>, KYC confirmation calls in five Indian languages (Scaler × Wispr Flow finalist). A <b>multi-agent workflow</b> for a US bank that cut 40 hrs to 10. <b>Sahayak</b>, long-term memory for an assistant. And a <b>voice agent with a 3D avatar</b> that replies in under 2 seconds.'},
     {k:['impact','results','numbers','metrics','cgi','achieve'], q:'What impact has he had?',
-     a:'At CGI his systems cut a finance evaluation run from <b>2 hrs to 5 min</b> and ETL configuration from <b>12 hrs to 10 min</b>, and lifted QA productivity <b>30–40%</b>. That earned him the <b>Gold Award</b> (Aug 2026) and two <b>Bronze Awards</b>, plus four recognitions.'},
+     a:'At CGI his systems cut a finance evaluation run from <b>2 hrs to 5 min</b> and ETL configuration from <b>12 hrs to 10 min</b>, and lifted QA productivity <b>30–40%</b>.'},
     {k:['train','training','teach','course','workshop','team'], q:'Can he train my team?',
      a:'Yes. He taught a full 10-module AI engineering course, now on YouTube with Colab labs so anyone can learn along with him, and runs workshops at SVIT. He shapes GenAI training around the tools your engineers already use.'},
     {k:['now','current','doing','job','role','ms clinical','where'], q:'What is he doing now?',
