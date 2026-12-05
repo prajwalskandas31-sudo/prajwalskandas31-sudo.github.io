@@ -168,13 +168,32 @@ a{color:inherit}
 <style>
 .tl{list-style:none;margin:0;padding:0;position:relative}
 .tl::before{content:"";position:absolute;left:21px;top:10px;bottom:10px;width:8px;border-radius:4px;background:var(--red)}
-.tl li{position:relative;display:grid;grid-template-columns:52px minmax(0,190px) minmax(0,1fr);gap:8px 24px;padding:0 0 clamp(28px,3vw,40px)}
-.tl li::before{content:"";grid-column:1;width:30px;height:30px;margin:2px 0 0 10px;border-radius:50%;background:var(--node);border:6px solid var(--red);position:relative;z-index:1}
-.tl li.on::before{width:40px;height:40px;margin:-3px 0 0 5px;border:7px solid var(--ink)}
-.tl .when{font-weight:700;color:var(--mute);white-space:nowrap;padding-top:4px}
-.tl h3 span{display:block;font-size:16px;font-weight:600;color:var(--mute);margin-top:4px;letter-spacing:0}
-.tl p{margin:10px 0 0}
-.tl ul{margin:10px 0 0;padding-left:20px}
+.tl>li{position:relative;display:grid;grid-template-columns:52px minmax(0,170px) minmax(0,1fr);gap:8px 24px;padding:0 0 clamp(22px,2.6vw,32px)}
+.tl>li::before{content:"";grid-column:1;width:30px;height:30px;margin:14px 0 0 10px;border-radius:50%;background:var(--node);border:6px solid var(--red);position:relative;z-index:1}
+.tl>li.on::before{width:40px;height:40px;margin:9px 0 0 5px;border:7px solid var(--ink)}
+.tl>li.edu::before{border-color:var(--mute);border-style:dashed}
+.tl .when{font-weight:700;padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.tl .when span{white-space:nowrap}
+.tl .when code{font:600 12.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mute);background:var(--soft);border:1px solid var(--rule);border-radius:6px;padding:5px 8px;width:max-content}
+.tl .body{background:var(--soft);border:1px solid var(--rule);border-radius:18px;padding:clamp(18px,2.2vw,28px);display:grid;gap:14px;position:relative;overflow:hidden}
+.tl .on .body{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tl .on .body h3 span,.tl .on .body .pts li{color:color-mix(in srgb,var(--bg) 78%,var(--ink))}
+.tl .on .pts li{background:color-mix(in srgb,var(--bg) 10%,var(--ink));border-color:color-mix(in srgb,var(--bg) 18%,var(--ink))}
+.tl .tags li{background:var(--bg);border:1px solid var(--rule)}
+.tl .on .tags li{border-color:transparent;background:color-mix(in srgb,var(--bg) 14%,var(--ink));color:var(--bg)}
+.tl .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px 20px;flex-wrap:wrap}
+.tl h3{font-size:clamp(21px,2vw,25px)}
+.tl h3 span{display:block;font-size:15.5px;font-weight:600;color:var(--mute);margin-top:6px;letter-spacing:0}
+.kp{display:flex;flex-wrap:wrap;gap:8px}
+.kp b{display:inline-flex;flex-direction:column;padding:8px 12px;border-radius:12px;background:var(--bg);border:1px solid var(--rule);font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.1;min-width:96px}
+.kp b small{font-size:12.5px;font-weight:600;color:var(--mute);letter-spacing:0;margin-top:3px}
+.tl .on .kp b{background:var(--red);border-color:var(--red);color:#fff}.tl .on .kp b small{color:#ffe1df}
+.pts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pts li{background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:10px 12px 10px 34px;position:relative;font-size:15px;line-height:1.5}
+.pts li::before{content:"";position:absolute;left:12px;top:15px;width:10px;height:10px;border-radius:50%;border:3px solid var(--red)}
+.edu .pts li::before{border-color:var(--mute)}
+@media(max-width:900px){.pts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.tl::before{left:9px;width:6px}.tl>li::before{width:24px;height:24px;margin:6px 0 0 0;border-width:5px}.tl>li.on::before{width:28px;height:28px;margin:4px 0 0 -2px;border-width:6px}.tl .body{padding:16px}.kp b{min-width:0;font-size:18px}.tl>li{grid-template-columns:26px minmax(0,1fr);gap:8px 12px}.tl .when{grid-column:2;padding:6px 0 0;flex-direction:row;align-items:center;flex-wrap:wrap}.tl .body{grid-column:2}}
 .aw{margin-top:8px;padding:clamp(20px,3vw,32px);border-radius:16px;background:var(--soft)}
 .aw h3{margin-bottom:16px}
 .aw ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 24px}
@@ -190,12 +209,21 @@ a{color:inherit}
 <section class="band" id="journey"><div class="wrap">
   <div class="head"><b class="rd" style="background:var(--red)">R</b><h2>The career line</h2></div>
   <ol class="tl">
-    <li class="on"><div class="when">Dec 2026 to now</div><div class="body"><h3>MS Clinical Research<span>AI Engineer, founding AI engineering team</span></h3><p>Building the company's AI engineering branch from scratch with one other engineer: internal AI tools first, then products for other clients.</p></div></li>
-    <li><div class="when">Feb 2025 to Nov 2026</div><div class="body"><h3>CGI, Bengaluru<span>Associate Software Engineer, Enterprise Generative AI and Automation</span></h3>
-      <ul><li>Owned an enterprise AI document comparison platform end to end: OCR, text, visual and semantic comparison, client demos and roadmap.</li><li>Architected a multi-agent, LLM-to-LLM workflow for a US bank and an evaluation and refinement pipeline for a US finance client.</li><li>Built a framework-agnostic AI test generator (Robot Framework, Tree-sitter, BDD) and an MCP-based Playwright script generator.</li><li>Chose between GPT and Claude models on Azure AI Foundry and AWS Bedrock by accuracy, latency and cost.</li><li>De facto product owner across three AI platforms, from discovery to leadership demos.</li><li>Represented our AI products to directors, VPs and clients: Leadership Connect 2025, the Innovation Showcase at CGI Elevate 2026, and Envision 2026.</li></ul></div></li>
-    <li><div class="when">Oct 2024 to Jan 2025</div><div class="body"><h3>Birrd.in<span>Trainee, Lead Robotics and Drones Instructor, R&amp;D</span></h3><p>Led R&amp;D on IoT-integrated robots with C-based control logic. Tuned sensor fusion and validated firmware, cutting latency 30% and improving reliability 40%.</p></div></li>
-    <li><div class="when">Dec 2023 to Sep 2024</div><div class="body"><h3>L2M Rail (Lab To Market Innovations)<span>GUI Trainee, then Full Stack Engineer Trainee, for Indian Railways</span></h3><p>Built REST APIs in Python and Django and tuned SQL schemas: API responses 25% faster, data-entry errors down 60%. Then automated database maintenance, monitoring and reporting, cutting report generation time by 70% and deployment downtime by half.</p></div></li>
-    <li class="edu"><div class="when">2024</div><div class="body"><h3>B.E. in Computer Science and Engineering<span>Sai Vidya Institute of Technology, VTU · CGPA 7.98</span></h3><ul><li>Best Leadership Award at graduation, for work across culturals, tech events, NCC and NSS.</li><li>Final-year IoT smart street-light project: KSCST finalist with a funding grant.</li><li>First place in debate at VTU Fest 2023; student coordinator of Sanchalana, the college fest.</li><li>Microsoft Azure AI Fundamentals (AI-900) and HackerRank SQL.</li></ul></div></li>
+    <li class="on"><div class="when"><span>Dec 2026 to now</span><code>current role</code></div><div class="body">
+      <div class="hd"><h3>MS Clinical Research<span>AI Engineer, founding AI engineering team</span></h3></div>
+      <ul class="pts"><li>Building the company's AI engineering branch from scratch, as one of its first two engineers.</li><li>Internal AI tools first, then AI products to take to the company's clients.</li></ul><ul class="tags"><li>Claude Code</li><li>Python</li><li>LLM apps</li><li>Team building</li></ul></div></li>
+    <li><div class="when"><span>Feb 2025 to Nov 2026</span><code>1 yr 10 mos</code></div><div class="body">
+      <div class="hd"><h3>CGI, Bengaluru<span>Associate Software Engineer, Enterprise Generative AI and Automation</span></h3><div class="kp"><b>2h → 5m<small>eval pipeline</small></b><b>40h → 10h<small>multi-agent flow</small></b><b>12h → 10m<small>ETL configs</small></b><b>7<small>awards</small></b></div></div>
+      <ul class="pts"><li>Owned an enterprise AI document comparison platform end to end: OCR, text, visual and semantic comparison, demos and roadmap.</li><li>Architected a multi-agent, LLM-to-LLM workflow for a US bank, and an evaluation and refinement pipeline for a US finance client.</li><li>Built a framework-agnostic AI test generator (Robot Framework, Tree-sitter, BDD) and an MCP-based Playwright script generator.</li><li>Chose between GPT and Claude on Azure AI Foundry and AWS Bedrock by accuracy, latency and cost.</li><li>De facto product owner across three AI platforms, from customer discovery to leadership demos.</li><li>Represented our AI products at Leadership Connect 2025, CGI Elevate 2026 and Envision 2026.</li></ul><ul class="tags"><li>Azure AI Foundry</li><li>AWS Bedrock</li><li>GPT</li><li>Claude</li><li>LangGraph</li><li>MCP</li><li>FastAPI</li><li>Next.js</li><li>Redis / RQ</li><li>Docker</li></ul></div></li>
+    <li><div class="when"><span>Oct 2024 to Jan 2025</span><code>4 mos</code></div><div class="body">
+      <div class="hd"><h3>Birrd.in<span>Lead Robotics and Drones Instructor, R&amp;D</span></h3><div class="kp"><b>−30%<small>robot latency</small></b><b>+40%<small>reliability</small></b></div></div>
+      <ul class="pts"><li>Led R&amp;D on IoT-integrated robots, with C-based control logic linking sensors to actuators.</li><li>Tuned sensor-fusion workflows and protocols to cut system latency by about 30%.</li><li>Wrote automated drone flight tests for stability, power and navigation, and optimised payload balance for longer flights.</li><li>Set up automated firmware regression testing, raising reliability by about 40%.</li></ul><ul class="tags"><li>C</li><li>IoT</li><li>Arduino</li><li>Drones</li><li>Sensor fusion</li></ul></div></li>
+    <li><div class="when"><span>Dec 2023 to Sep 2024</span><code>10 mos</code></div><div class="body">
+      <div class="hd"><h3>L2M Rail (Lab To Market Innovations)<span>GUI Trainee, then Full Stack Engineer Trainee, for Indian Railways</span></h3><div class="kp"><b>−70%<small>report time</small></b><b>+25%<small>API speed</small></b><b>−60%<small>entry errors</small></b><b>−50%<small>downtime</small></b></div></div>
+      <ul class="pts"><li>Built and maintained REST APIs in Python and Django, refactoring serialization for faster responses.</li><li>Tuned SQL schemas with indexing and added validation that removed manual data checks.</li><li>Automated database maintenance, monitoring and alerting, and replaced manual reports with data pipelines.</li><li>Wrote CI/CD scripts for backend services to cut deployment downtime.</li></ul><ul class="tags"><li>Python</li><li>Django</li><li>PostgreSQL</li><li>SQL</li><li>CI/CD</li><li>REST</li></ul></div></li>
+    <li class="edu"><div class="when"><span>Graduated 2024</span><code>CGPA 7.98</code></div><div class="body">
+      <div class="hd"><h3>B.E. in Computer Science and Engineering<span>Sai Vidya Institute of Technology, VTU</span></h3></div>
+      <ul class="pts"><li>Best Leadership Award at graduation, for work across culturals, tech events, NCC and NSS.</li><li>Final-year IoT smart street-light project: KSCST finalist with a funding grant.</li><li>First place in debate at VTU Fest 2023; student coordinator of Sanchalana, the college fest.</li><li>Microsoft Azure AI Fundamentals (AI-900) and HackerRank SQL.</li></ul></div></li>
   </ol>
   <div class="aw"><h3>Seven awards at CGI in under two years</h3><ul>
     <li class="g"><b>Gold Award, India</b><span>Aug 2026 · presented by Director Jayalatha Ramachandran, for AI PoCs, solution design and client engagements</span></li>
